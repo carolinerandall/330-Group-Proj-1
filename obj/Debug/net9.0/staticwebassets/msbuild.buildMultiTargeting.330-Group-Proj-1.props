@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/330-Group-Proj-1.props" />
+</Project>
