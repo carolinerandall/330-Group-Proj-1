@@ -665,25 +665,24 @@
     ]
   },
   "packageFolders": {
-    "/Users/carolinerandall/.nuget/packages/": {}
+    "C:\\Users\\cwbru\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/carolinerandall/MIS330GP1/330-Group-Proj-1/330-Group-Proj-1.csproj",
+      "projectUniqueName": "C:\\Users\\cwbru\\OneDrive\\Documents\\330\\project\\330-Group-Proj-1\\330-Group-Proj-1.csproj",
       "projectName": "330-Group-Proj-1",
-      "projectPath": "/Users/carolinerandall/MIS330GP1/330-Group-Proj-1/330-Group-Proj-1.csproj",
-      "packagesPath": "/Users/carolinerandall/.nuget/packages/",
-      "outputPath": "/Users/carolinerandall/MIS330GP1/330-Group-Proj-1/obj/",
+      "projectPath": "C:\\Users\\cwbru\\OneDrive\\Documents\\330\\project\\330-Group-Proj-1\\330-Group-Proj-1.csproj",
+      "packagesPath": "C:\\Users\\cwbru\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\cwbru\\OneDrive\\Documents\\330\\project\\330-Group-Proj-1\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/Users/carolinerandall/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\cwbru\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
       ],
       "sources": {
-        "/opt/homebrew/Cellar/dotnet/9.0.8/libexec/library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -702,7 +701,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.100"
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net9.0": {
@@ -740,7 +739,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet/9.0.8/libexec/sdk/9.0.109/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
