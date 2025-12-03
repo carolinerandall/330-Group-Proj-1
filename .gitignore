@@ -1,0 +1,54 @@
+## .NET Core / ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+
+## Visual Studio
+.vs/
+*.vsidx
+*.vspscc
+
+## Rider
+.idea/
+
+## User-specific files
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+## Sensitive configuration files
+appsettings.json
+appsettings.*.json
+!appsettings.json.example
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+## NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+## Others
+.DS_Store
+*.swp
+*.swo
+*~
+
